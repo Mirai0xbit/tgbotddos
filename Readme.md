@@ -1,5 +1,6 @@
-# 🤖 Unified Telegram DDoS Bot (v2)
-
+<div align="center">
+  <img src="c65bf01e-ace4-468e-86db-88f5e306460f.png" width="300" height="200">
+</div>
 A single Telegram bot that wires up **all** of your DDoS files behind
 clickable inline menus, writable targets, auto proxy fetching, live
 attack status, and scheduled runs.
