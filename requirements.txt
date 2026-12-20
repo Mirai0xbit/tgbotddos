@@ -1,0 +1,11 @@
+python-telegram-bot==20.7
+requests
+aiohttp
+pysocks
+wget
+cloudscraper
+urllib3
+scapy
+fake-useragent
+rich
+colorama
